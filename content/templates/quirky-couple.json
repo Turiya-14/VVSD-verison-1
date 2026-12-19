@@ -1,0 +1,37 @@
+{
+  "slug": "quirky-couple",
+  "order": 9,
+  "name": {
+    "en": "Quirky Couple",
+    "mr": "क्वर्की कपल"
+  },
+  "description": {
+    "en": "A playful scene built around the two of you, from a scooter ride to your favourite in-joke.",
+    "mr": "तुमच्या दोघांवर बेतलेलं खेळकर चित्र: स्कूटरची सफर असो वा तुमची खास गंमत."
+  },
+  "traditions": [
+    "marathi",
+    "hindu-north",
+    "gujarati",
+    "south-indian",
+    "muslim",
+    "christian"
+  ],
+  "style": "illustrated",
+  "events": [
+    "save-the-date",
+    "engagement",
+    "sangeet",
+    "wedding"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "essential",
+  "badges": [],
+  "previewVideo": null,
+  "poster": "/templates/quirky-couple.webp",
+  "demoUrl": null
+}

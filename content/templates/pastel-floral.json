@@ -1,0 +1,38 @@
+{
+  "slug": "pastel-floral",
+  "order": 1,
+  "name": {
+    "en": "Pastel Floral",
+    "mr": "पेस्टल फ्लोरल"
+  },
+  "description": {
+    "en": "A fabric-and-flower arch in rose pink and powder blue, with your names stacked in a soft serif.",
+    "mr": "गुलाबी आणि फिकट निळ्या रंगातील फुलांची कमान, आणि मधोमध नाजूक अक्षरांत तुमची नावं."
+  },
+  "traditions": [
+    "marathi",
+    "hindu-north",
+    "gujarati",
+    "south-indian",
+    "christian"
+  ],
+  "style": "floral",
+  "events": [
+    "wedding",
+    "engagement",
+    "reception",
+    "save-the-date"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "essential",
+  "badges": [
+    "most-loved"
+  ],
+  "previewVideo": null,
+  "poster": "/templates/pastel-floral.webp",
+  "demoUrl": "/demo/pastel-floral"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "animated-story",
+  "order": 5,
+  "name": {
+    "en": "Animated Story",
+    "mr": "ॲनिमेटेड स्टोरी"
+  },
+  "description": {
+    "en": "Guests walk through a marigold doorway into your home before the invite appears. A short story told on screen.",
+    "mr": "झेंडूच्या तोरणाच्या दारातून पाहुणे घरात येतात आणि मग आमंत्रण उलगडतं. पडद्यावरची एक छोटी गोष्ट."
+  },
+  "traditions": [
+    "marathi",
+    "hindu-north"
+  ],
+  "style": "animated",
+  "events": [
+    "wedding"
+  ],
+  "languages": [
+    "mr",
+    "hi",
+    "en"
+  ],
+  "plan": "royal-suite",
+  "badges": [
+    "new"
+  ],
+  "previewVideo": null,
+  "poster": "/templates/animated-story.webp",
+  "demoUrl": "/demo/animated-story"
+}

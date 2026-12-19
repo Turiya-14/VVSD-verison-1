@@ -1,0 +1,19 @@
+{
+  "_note": "TODO(Viraj): add the recordings and videos (paths in /public/media/...). Anything null shows a 'coming soon' state.",
+  "voice": {
+    "mr": {
+      "src": null,
+      "transcript": "नमस्कार आजी! मी विवाह संदेशकडून बोलतेय. आर्या आणि रोहन यांचा शुभविवाह उद्या सकाळी ११:४५ वाजता, त्र्यंबक रोडवरील विवाह लॉन्सवर आहे. आपण नक्की या, सगळे आपली वाट पाहत आहेत. धन्यवाद!"
+    },
+    "hi": {
+      "src": null,
+      "transcript": "नमस्ते दादी जी! मैं विवाह संदेश से बोल रही हूँ। आर्या और रोहन का शुभ विवाह कल सुबह 11:45 बजे, त्र्यंबक रोड के विवाह लॉन में है। आप ज़रूर आइए, सब आपका इंतज़ार कर रहे हैं। धन्यवाद!"
+    }
+  },
+  "showreel": { "src": null, "poster": "/templates/animated-story.webp" },
+  "videoStyles": [
+    { "id": "illustrated", "src": null, "poster": "/templates/royal-palace.webp" },
+    { "id": "caricature", "src": null, "poster": "/templates/quirky-couple.webp" },
+    { "id": "saveTheDate", "src": null, "poster": "/templates/pastel-floral.webp" }
+  ]
+}

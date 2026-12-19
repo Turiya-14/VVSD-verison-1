@@ -1,0 +1,290 @@
+@import "tailwindcss";
+
+/* Brand tokens. Maroon and background are the logo's exact colours. */
+@theme {
+  --color-maroon: #8c1d40;
+  --color-maroon-deep: #6b1530;
+  --color-maroon-tint: #f3e4e8;
+  --color-gold: #c9a24a; /* decorative only: lines, icons, prices on maroon. Never body text. */
+  --color-gold-soft: #ead9b0;
+  --color-rose: #e8b4b8;
+  --color-rose-tint: #f8e7e8;
+  --color-bg: #f6f9f8;
+  --color-cream: #fbf6ee;
+  --color-ink: #2b1a14;
+  --color-ink-soft: #5c4a43;
+
+  /* Eczar and Mukta cover Latin and Devanagari; demo invites swap in their own invite fonts (demo.css). */
+  --font-serif: var(--serif-stack);
+  --font-sans: var(--sans-stack);
+  --font-script: var(--script-stack);
+
+  --animate-fade-up: fade-up 0.7s ease-out both;
+}
+
+@layer base {
+  :root {
+    --serif-stack: var(--font-eczar), Georgia, serif;
+    --sans-stack: var(--font-mukta), system-ui, sans-serif;
+    --script-stack: var(--font-eczar), Georgia, serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    /* Keep scrolled-to content clear of the sticky header (route changes, #anchors). */
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    text-wrap: balance;
+  }
+
+
+  :focus-visible {
+    outline: 3px solid var(--color-maroon);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .on-maroon :focus-visible {
+    outline-color: var(--color-gold-soft);
+  }
+}
+
+/*
+ * Devanagari lines on the English site (the blessing, the word band, voice transcripts).
+ * Unlayered on purpose: they must beat Tailwind's tracking-* utilities. Letter-spacing
+ * breaks the shirorekha (headline stroke) and conjuncts.
+ */
+:is(:lang(mr), :lang(hi)):is(h1, h2, h3, [class*="tracking-"]) {
+  letter-spacing: 0;
+}
+
+/*
+ * WhatsApp buttons wear the brand rather than WhatsApp green: maroon with a gold mark on light
+ * pages, gilded with maroon text on maroon panels (.on-maroon). The glyph keeps them recognisable.
+ * In the components layer so utilities (padding, size) still win.
+ */
+@layer components {
+  .btn-wa {
+    background: var(--color-maroon);
+    color: #fff;
+    box-shadow: 0 8px 18px -10px rgb(107 21 48 / 0.7);
+  }
+  .btn-wa:hover {
+    background: var(--color-maroon-deep);
+  }
+  .btn-wa > svg {
+    color: var(--color-gold-soft);
+  }
+  .on-maroon .btn-wa {
+    background: linear-gradient(180deg, #f4e7c6, #dcbf7c);
+    color: var(--color-maroon-deep);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.55),
+      0 8px 20px -10px rgb(0 0 0 / 0.55);
+  }
+  .on-maroon .btn-wa:hover {
+    background: linear-gradient(180deg, #f8eed5, #e4c98a);
+  }
+  .on-maroon .btn-wa > svg {
+    color: var(--color-maroon);
+  }
+
+  /* The floating chat button: maroon, a gold ring, and a soft gold ripple now and then. */
+  .wa-float::after {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    border: 2px solid var(--color-gold);
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wa-float::after {
+    animation: wa-ripple 5s ease-out 2s infinite;
+  }
+}
+
+@keyframes wa-ripple {
+  0% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  35%,
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+
+/* Swipe rows (film strip, invitation cards, topic chips): swipeable, no grey scrollbar. */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Pricing: the content package drawn as a ticket with a perforated, notched stub. */
+.ticket-stub {
+  border-top: 2px dashed rgb(140 29 64 / 0.35);
+}
+.ticket-stub::before,
+.ticket-stub::after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #fff; /* the section's background, so the notch reads as cut out */
+}
+.ticket-stub::before {
+  left: -15px;
+}
+.ticket-stub::after {
+  right: -15px;
+}
+@media (min-width: 64rem) {
+  .ticket-stub {
+    border-top: 0;
+    border-left: 2px dashed rgb(140 29 64 / 0.35);
+  }
+  .ticket-stub::after {
+    top: auto;
+    right: auto;
+    bottom: -15px;
+    left: -15px;
+  }
+}
+
+/* Gentle fade-up on scroll, CSS only. Skipped when the visitor prefers reduced motion. */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    [data-reveal] {
+      animation: fade-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+/* Hero phone: the invite "opens" once, like a card, then rests. */
+@keyframes doors-left {
+  to {
+    transform: translateX(-100%);
+  }
+}
+@keyframes doors-right {
+  to {
+    transform: translateX(100%);
+  }
+}
+.door-left {
+  animation: doors-left 1s cubic-bezier(0.6, 0, 0.3, 1) 0.3s forwards;
+}
+.door-right {
+  animation: doors-right 1s cubic-bezier(0.6, 0, 0.3, 1) 0.3s forwards;
+}
+
+/* Hero placeholder slideshow until the real reel arrives. */
+@keyframes slide-cycle {
+  0%,
+  28% {
+    opacity: 1;
+  }
+  33%,
+  95% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.slide-cycle > * {
+  animation: slide-cycle 12s infinite;
+}
+.slide-cycle > *:nth-child(2) {
+  animation-delay: 4s;
+  opacity: 0;
+}
+.slide-cycle > *:nth-child(3) {
+  animation-delay: 8s;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .door-left,
+  .door-right {
+    animation: none;
+    display: none;
+  }
+  .slide-cycle > * {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Visible marker for content that is still missing. */
+.todo {
+  display: inline-block;
+  border: 1.5px dashed currentColor;
+  border-radius: 6px;
+  padding: 0 0.4em;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85em;
+  opacity: 0.85;
+}
+
+/* Long-form text on legal pages. */
+.prose-legal h2 {
+  font-size: 1.6rem;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  color: var(--color-maroon);
+}
+.prose-legal p,
+.prose-legal li {
+  color: var(--color-ink-soft);
+  line-height: 1.75;
+}
+.prose-legal ul {
+  list-style: disc;
+  padding-left: 1.4rem;
+  margin: 0.75rem 0;
+}
+.prose-legal li + li {
+  margin-top: 0.35rem;
+}
+.prose-legal p + p {
+  margin-top: 0.75rem;
+}

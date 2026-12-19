@@ -1,0 +1,121 @@
+{
+  "_note": "Sample data for /dashboard-demo. Not real guests or real results; every page that shows it says so.",
+  "invited": 420,
+  "delivery": [
+    {
+      "id": "waDelivered",
+      "count": 412,
+      "of": 420
+    },
+    {
+      "id": "waRead",
+      "count": 389,
+      "of": 420
+    },
+    {
+      "id": "smsDelivered",
+      "count": 61,
+      "of": 64
+    },
+    {
+      "id": "voiceAnswered",
+      "count": 131,
+      "of": 180
+    }
+  ],
+  "functions": [
+    {
+      "id": "haldi",
+      "yes": 86,
+      "no": 9,
+      "pending": 25,
+      "people": 142,
+      "veg": 120,
+      "jain": 22
+    },
+    {
+      "id": "mehendi",
+      "yes": 121,
+      "no": 18,
+      "pending": 41,
+      "people": 236,
+      "veg": 201,
+      "jain": 35
+    },
+    {
+      "id": "wedding",
+      "yes": 301,
+      "no": 37,
+      "pending": 82,
+      "people": 612,
+      "veg": 540,
+      "jain": 72
+    },
+    {
+      "id": "reception",
+      "yes": 244,
+      "no": 52,
+      "pending": 84,
+      "people": 487,
+      "veg": 421,
+      "jain": 66
+    }
+  ],
+  "recent": [
+    {
+      "family": {
+        "en": "Kulkarni",
+        "mr": "कुलकर्णी",
+        "hi": "कुलकर्णी"
+      },
+      "event": "wedding",
+      "reply": "yes",
+      "people": 4,
+      "minutes": 3
+    },
+    {
+      "family": {
+        "en": "Shaikh",
+        "mr": "शेख",
+        "hi": "शेख़"
+      },
+      "event": "reception",
+      "reply": "yes",
+      "people": 2,
+      "minutes": 11
+    },
+    {
+      "family": {
+        "en": "Patil",
+        "mr": "पाटील",
+        "hi": "पाटिल"
+      },
+      "event": "haldi",
+      "reply": "no",
+      "people": 0,
+      "minutes": 26
+    },
+    {
+      "family": {
+        "en": "Mehta",
+        "mr": "मेहता",
+        "hi": "मेहता"
+      },
+      "event": "mehendi",
+      "reply": "yes",
+      "people": 5,
+      "minutes": 48
+    },
+    {
+      "family": {
+        "en": "Iyer",
+        "mr": "अय्यर",
+        "hi": "अय्यर"
+      },
+      "event": "wedding",
+      "reply": "yes",
+      "people": 3,
+      "minutes": 75
+    }
+  ]
+}

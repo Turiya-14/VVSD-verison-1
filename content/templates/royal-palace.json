@@ -1,0 +1,32 @@
+{
+  "slug": "royal-palace",
+  "order": 3,
+  "name": {
+    "en": "Royal Palace",
+    "mr": "रॉयल पॅलेस"
+  },
+  "description": {
+    "en": "A sandstone gateway, palms and lanterns, with the gate opening on your invite. Our premium showpiece.",
+    "mr": "वाळूच्या दगडातील राजवाड्याचं प्रवेशद्वार उघडतं आणि आमंत्रण दिसतं. आमचं खास प्रीमियम डिझाइन."
+  },
+  "traditions": [
+    "hindu-north",
+    "marathi",
+    "gujarati"
+  ],
+  "style": "royal",
+  "events": [
+    "wedding",
+    "reception"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "premium",
+  "badges": [],
+  "previewVideo": null,
+  "poster": "/templates/royal-palace.webp",
+  "demoUrl": "/demo/royal-palace"
+}

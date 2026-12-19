@@ -1,0 +1,1244 @@
+{
+  "meta": {
+    "ogAlt": "Vivah Sandesh: wedding invites designed, sent and tracked",
+    "home": {
+      "title": "Vivah Sandesh: wedding invites designed, sent and tracked",
+      "description": "The Digital Wedding Suite: royal invitations on WhatsApp, AI voice announcements and live RSVP tracking for every function, in English, Hindi and Marathi."
+    },
+    "invites": {
+      "title": "Wedding invite designs",
+      "description": "Browse wedding invite designs by tradition, style, function and language: Marathi, Hindu, Muslim, Sikh, Christian and more, each personalised for you."
+    },
+    "pricing": {
+      "title": "Pricing and plans",
+      "description": "Essential, Premium (₹6,999 per event) and Royal Suite (₹12,999 per event) packages, add-ons, and a ₹35,000 wedding content creation package."
+    },
+    "howItWorks": {
+      "title": "How it works",
+      "description": "From your guest list to RSVPs: how Vivah Sandesh designs your invite, sends it on WhatsApp and SMS, reminds guests and counts who's coming."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Chat with Vivah Sandesh on WhatsApp about your wedding invite. Serving Mumbai, Thane, Nashik, Pune and families across India."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "How Vivah Sandesh collects, uses and protects your data and your guests' phone numbers, under India's Digital Personal Data Protection Act."
+    },
+    "terms": {
+      "title": "Terms of service",
+      "description": "The terms for ordering wedding invites and messaging services from Vivah Sandesh."
+    },
+    "refunds": {
+      "title": "Refund policy",
+      "description": "Payments, cancellations and refunds for Vivah Sandesh wedding invite plans."
+    },
+    "dashboardDemo": {
+      "title": "Host dashboard demo",
+      "description": "See the live RSVP dashboard families get: invites delivered and read, replies for each function and headcount for the caterer. Sample data."
+    },
+    "cinematicVideos": {
+      "title": "Cinematic video invites",
+      "description": "Illustrated, caricature and save-the-date video invites made from your photos and story, in English, Marathi and Hindi. Prices and timelines."
+    },
+    "about": {
+      "title": "About us",
+      "description": "Vivah Sandesh is a wedding invite studio in Maharashtra. We design invites, send them to every guest and tell families who's coming."
+    },
+    "faq": {
+      "title": "Questions and answers",
+      "description": "Answers on delivery times, changes, languages, how guests reply, payments, refunds and privacy for Vivah Sandesh wedding invites."
+    },
+    "realWeddings": {
+      "title": "Real weddings",
+      "description": "Real invites we've made for families, with their live invite pages and videos."
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "mostPopular": "Most popular",
+    "perEvent": "/ event"
+  },
+  "nav": {
+    "primary": "Main",
+    "home": "Home",
+    "homeLabel": "Vivah Sandesh home",
+    "invites": "Invites",
+    "pricing": "Pricing",
+    "howItWorks": "How it works",
+    "contact": "Contact",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "chat": "Chat with us",
+    "videos": "Videos",
+    "realWeddings": "Real weddings",
+    "dashboardDemo": "Dashboard demo",
+    "about": "About",
+    "faq": "FAQ"
+  },
+  "whatsapp": {
+    "greeting": "Hi Vivah Sandesh!",
+    "fromPage": "I'm looking at your {page} and would like to know more.",
+    "template": "I saw the {template} design on your {page}.",
+    "plan": "I'm interested in the {plan} plan.",
+    "cta": "Chat on WhatsApp",
+    "floating": "Chat with us on WhatsApp",
+    "pages": {
+      "home": "home page",
+      "invites": "Invites page",
+      "pricing": "Pricing page",
+      "howItWorks": "How it works page",
+      "contact": "Contact page",
+      "privacy": "privacy policy",
+      "terms": "terms page",
+      "refunds": "refund policy",
+      "other": "website"
+    }
+  },
+  "planNames": {
+    "essential": "Essential",
+    "premium": "Premium",
+    "royal-suite": "Royal Suite"
+  },
+  "plans": {
+    "choose": "Choose {plan}",
+    "basePlan": "Base plan",
+    "askUs": "Ask us for the price",
+    "everythingIn": "Everything in {plan}, plus:",
+    "essential": {
+      "name": "Essential",
+      "guests": "Up to 200 guests",
+      "points": [
+        "WhatsApp delivery",
+        "Basic RSVP link",
+        "Single design revision"
+      ]
+    },
+    "premium": {
+      "name": "Premium",
+      "guests": "Up to 500 guests",
+      "points": [
+        "Animated cards",
+        "WhatsApp + SMS",
+        "Google Maps and calendar alerts"
+      ]
+    },
+    "royal-suite": {
+      "name": "Royal Suite",
+      "guests": "Unlimited guests",
+      "points": [
+        "Custom wedding microsite",
+        "AI video and voice reminders",
+        "Dedicated manager"
+      ]
+    }
+  },
+  "home": {
+    "hero": {
+      "script": "॥ शुभ विवाह ॥",
+      "brand": "Vivah Sandesh",
+      "title": "The Digital Wedding Suite",
+      "lead": "Royal invitations delivered on WhatsApp, personal AI voice announcements and live RSVP tracking for every function, from Haldi to Reception.",
+      "ctaPrimary": "See a live invite",
+      "ctaSecondary": "Chat on WhatsApp",
+      "chat": {
+        "label": "An example of how a guest receives the invite on WhatsApp, replies, and gets reminders and an entry pass",
+        "status": "Wedding invitations",
+        "invite": "{couple} warmly invite you and your family to their wedding.",
+        "open": "Open invitation",
+        "rsvp": "Coming to the Wedding and Reception · 4 of us",
+        "reminder": "Reminder: the Haldi is tomorrow at 10 AM. Tap for directions.",
+        "call": "Voice reminder in Marathi",
+        "pass": "Your entry pass",
+        "passSub": "Show this at the gate",
+        "chipDelivered": "Delivered",
+        "chipRsvp": "RSVP received",
+        "chipReminder": "Reminder sent"
+      }
+    },
+    "problem": {
+      "statement": "Printed cards take weeks to arrive. The phone rings all day with “where is the venue?”. And two days before the wedding, <em>you still don't know how many plates to order.</em>",
+      "answer": "Vivah Sandesh puts the invitation, directions to every venue, the timings and every guest's reply into one link on WhatsApp, so your family can enjoy the run-up instead of chasing it."
+    },
+    "suite": {
+      "title": "One link carries the whole wedding",
+      "intro": "We replace printing and phone calls with one elegant way to invite, guide and count every guest.",
+      "dispatch": {
+        "eyebrow": "WhatsApp direct dispatch",
+        "title": "Your invite, on every guest's phone",
+        "body": "High-resolution cards and video invites go straight to every guest through the official WhatsApp Business API: no personal numbers, no forwarding limits.",
+        "points": [
+          "A card for every function, from Haldi to Reception",
+          "Animated cards and video invites",
+          "SMS for guests who don't use WhatsApp"
+        ],
+        "cta": "Browse designs"
+      },
+      "microsite": {
+        "eyebrow": "Bespoke wedding microsite",
+        "title": "One link with everything guests need",
+        "body": "Each guest's link opens your own wedding page: music, your story and photo gallery, the itinerary and an RSVP form.",
+        "points": [
+          "Google Maps directions to every venue",
+          "Events saved to the guest's calendar",
+          "English, Hindi, Marathi and more"
+        ],
+        "cta": "Open a live demo",
+        "tap": "Tap to open"
+      },
+      "voice": {
+        "eyebrow": "Signature feature",
+        "title": "AI voice announcements",
+        "quote": "“Namaste Sharma ji, you are warmly invited to the Sangeet tonight at 7 PM. Tap the link for directions.”",
+        "points": [
+          {
+            "title": "Personal by name",
+            "body": "Each call greets the guest by name, the way a family elder would."
+          },
+          {
+            "title": "Regional languages",
+            "body": "Marathi, Hindi, English and more, in a warm and respectful tone."
+          },
+          {
+            "title": "Perfectly timed",
+            "body": "Reminder calls 24 hours and 2 hours before each function."
+          },
+          {
+            "title": "Reaches elders",
+            "body": "Ideal for grandparents and relatives who don't read WhatsApp messages."
+          }
+        ]
+      },
+      "dashboard": {
+        "eyebrow": "Real-time host dashboard",
+        "title": "Live RSVP intelligence",
+        "body": "Replies from WhatsApp, the microsite and calls land in one live guest list. Use the counts directly for catering, seating and hotel rooms.",
+        "points": [
+          "Attending, declined and pending, live",
+          "Headcount for every function",
+          "Meal choices for the caterer"
+        ],
+        "cta": "Open the dashboard demo",
+        "dash": {
+          "title": "Wedding dashboard",
+          "sample": "Sample",
+          "invited": "Invited",
+          "delivered": "Delivered",
+          "coming": "People coming",
+          "byFunction": "Replies by function",
+          "yesOf": "{yes} of {total}"
+        }
+      },
+      "videos": {
+        "eyebrow": "Animated videos",
+        "title": "Cinematic caricatures and invitation stories",
+        "body": "Video invites drawn from your story and photos, cut for WhatsApp and Instagram. For the wedding days themselves, our content team captures reels, stories and highlights.",
+        "points": [
+          "Caricature and story videos",
+          "Wedding content creation: 20 reels and 2 days of coverage",
+          "Live stories and highlights"
+        ],
+        "cta": "See video invites",
+        "videoTitle": "Our showreel"
+      }
+    },
+    "rituals": {
+      "title": "Every ritual, its own invitation",
+      "items": [
+        {
+          "title": "Haldi",
+          "body": "Turmeric-yellow card, dress-code note and morning timing"
+        },
+        {
+          "title": "Mehendi",
+          "body": "Green-and-gold theme with venue map and playlist"
+        },
+        {
+          "title": "Sangeet",
+          "body": "Performance line-up, dance video teaser and RSVP"
+        },
+        {
+          "title": "Pheras",
+          "body": "Muhurat time, ritual guide and live-stream link"
+        },
+        {
+          "title": "Reception",
+          "body": "Formal invite, dinner choice and hotel details"
+        }
+      ],
+      "note": "One guest list, five tailored invitations: each guest only receives the functions they are invited to.",
+      "inviteLine": "invite you to the"
+    },
+    "languagesLabel": "Invites in English, Hindi, Marathi and more",
+    "demos": {
+      "eyebrow": "Live demos and examples",
+      "title": "Tap open a real invite",
+      "intro": "Each of these is a working invite, just as your guests would get it: the opening, a countdown, functions with maps, RSVP and music. The names are examples.",
+      "galleryTitle": "Designs for every tradition",
+      "galleryIntro": "Royal burgundy and gold, soft florals or modern minimal: each design is redrawn with your names, colours and functions.",
+      "galleryCta": "Explore all designs"
+    },
+    "faq": {
+      "title": "What families ask us",
+      "items": [
+        {
+          "q": "How long does it take?",
+          "a": "It depends on the design and how many functions you have. We confirm your delivery date when you book, and can move faster if your dates are close."
+        },
+        {
+          "q": "Can we ask for changes?",
+          "a": "Yes. Essential includes one design revision, and you can add more revisions to any plan."
+        },
+        {
+          "q": "Which languages do you work in?",
+          "a": "English, Hindi, Marathi and more, on the invite, the microsite and the voice calls."
+        },
+        {
+          "q": "How do guests reply?",
+          "a": "Each guest opens the invite on WhatsApp, taps through to your wedding page and replies for each function, with guest count and meal choice. You see it all live."
+        },
+        {
+          "q": "What if we need to cancel?",
+          "a": "You pay 50% at booking and 50% before we send. If you cancel before our designers start work, we refund what you paid. Our refund policy has the details."
+        },
+        {
+          "q": "What happens to our guests' phone numbers?",
+          "a": "We use them only to send your wedding's invites and reminders. We never sell them or use them for marketing, and we delete them after the wedding on request."
+        }
+      ],
+      "howLink": "See how it works, step by step"
+    },
+    "pricing": {
+      "eyebrow": "Pricing",
+      "title": "Plans for every wedding",
+      "intro": "Three packages, from WhatsApp invites with an RSVP link to a fully managed suite. Prices are per event.",
+      "cta": "See add-ons and the wedding content package"
+    },
+    "closing": {
+      "title": "॥ शुभ मंगल सावधान ॥",
+      "body": "Tell us your dates and functions on WhatsApp, and we'll take care of every invitation from here."
+    }
+  },
+  "ctaBand": {
+    "title": "Let's plan your invite together",
+    "body": "Tell us your dates and functions on WhatsApp. A real person replies, usually within 30 minutes between 10 AM and 8 PM.",
+    "button": "Chat on WhatsApp"
+  },
+  "store": {
+    "filtersLabel": "Filter designs",
+    "filters": {
+      "tradition": "Tradition",
+      "style": "Style",
+      "event": "Function",
+      "language": "Language",
+      "price": "Price from"
+    },
+    "all": "All",
+    "options": {
+      "tradition": {
+        "marathi": "Marathi",
+        "hindu-north": "Hindu North Indian",
+        "gujarati": "Gujarati",
+        "south-indian": "South Indian",
+        "muslim": "Muslim (Nikah, Walima)",
+        "sikh": "Sikh (Anand Karaj)",
+        "christian": "Christian"
+      },
+      "style": {
+        "floral": "Pastel and floral",
+        "royal": "Royal and traditional",
+        "illustrated": "Illustrated and sketch",
+        "animated": "Animated story"
+      },
+      "event": {
+        "wedding": "Wedding",
+        "engagement": "Engagement",
+        "haldi": "Haldi",
+        "mehendi": "Mehendi",
+        "sangeet": "Sangeet",
+        "reception": "Reception",
+        "save-the-date": "Save the date"
+      },
+      "language": {
+        "en": "English",
+        "mr": "Marathi",
+        "hi": "Hindi"
+      },
+      "price": {
+        "under-5k": "Under ₹5,000",
+        "5k-20k": "₹5,000 to ₹20,000",
+        "over-20k": "Over ₹20,000"
+      }
+    },
+    "count": "{count, plural, =0 {No designs} one {# design} other {# designs}}",
+    "clear": "Clear filters",
+    "emptyTitle": "Nothing matches yet",
+    "emptyBody": "We design for every tradition. Tell us what you're looking for and we'll send you options on WhatsApp.",
+    "emptyMessage": "I couldn't find the design I want in your store.",
+    "openDemo": "Open live demo",
+    "askOnWhatsApp": "Ask on WhatsApp",
+    "askShort": "Ask",
+    "askAbout": "Ask on WhatsApp about {name}",
+    "posterAlt": "{name} invite design, sample preview",
+    "badges": {
+      "new": "New",
+      "trending": "Trending",
+      "most-loved": "Most loved"
+    },
+    "breadcrumbStore": "Invites",
+    "liveDemo": "Live demo"
+  },
+  "invites": {
+    "title": "Find your wedding invite",
+    "intro": "Every design is redrawn with your names, colours and functions. Filter by tradition, style, function and language, then open a design to see it with your own names.",
+    "listHeading": "All designs",
+    "note": "Cards marked “Sample preview” use placeholder art. Designs with a Live demo button open a working invite.",
+    "ctaTitle": "Don't see your style?",
+    "ctaBody": "We also design from scratch, including South Indian, Sikh, Christian, minimal and photo-led invites. Tell us what you have in mind."
+  },
+  "pricing": {
+    "title": "Simple plans, priced per event",
+    "intro": "Three packages, from WhatsApp invites with an RSVP link to a fully managed suite with a custom microsite, AI voice reminders and a dedicated manager.",
+    "plansHeading": "The three plans",
+    "note": "Prices are per event, GST as applicable. Each plan includes everything in the one before it.",
+    "planners": "Complimentary setup for registered wedding planners.",
+    "addons": {
+      "title": "Add what your wedding needs",
+      "intro": "Add any of these to a plan. Ask us for a quote.",
+      "cta": "Ask about add-ons",
+      "message": "I'd like to know more about your add-ons.",
+      "items": [
+        {
+          "name": "Extra design revisions",
+          "body": "More rounds of changes, on any plan."
+        },
+        {
+          "name": "Video caricature",
+          "body": "A playful drawn video of the two of you."
+        },
+        {
+          "name": "QR entry passes",
+          "body": "A pass for every guest, scanned at the venue gate for smooth check-in."
+        },
+        {
+          "name": "Live-stream page",
+          "body": "The ceremony streamed on your invite page for guests who can't travel."
+        }
+      ],
+      "askPrice": "Ask us"
+    },
+    "content": {
+      "eyebrow": "Wedding content creation",
+      "title": "Capture every moment. Relive every emotion.",
+      "intro": "A dedicated content package for your wedding celebrations.",
+      "priceLabel": "Package price",
+      "cta": "Book content creation",
+      "message": "I'd like the wedding content creation package.",
+      "includedTitle": "What's included",
+      "items": [
+        {
+          "name": "20 reels",
+          "body": "Creative short-form wedding videos"
+        },
+        {
+          "name": "2 days of coverage",
+          "body": "Dedicated content coverage across two days"
+        },
+        {
+          "name": "Live stories and highlights",
+          "body": "Real-time stories and curated highlights"
+        },
+        {
+          "name": "Unlimited raw data",
+          "body": "All captured raw content shared with you"
+        },
+        {
+          "name": "Couple page management",
+          "body": "We manage the couple's wedding content page"
+        },
+        {
+          "name": "Mehndi and Sangeet coverage",
+          "body": "Coverage of both the Mehndi and the Sangeet"
+        }
+      ],
+      "stubNote": "GST as applicable"
+    },
+    "rules": {
+      "items": [
+        {
+          "title": "Pay in two parts",
+          "body": "50% when you book and 50% before we send the invites to your guests."
+        },
+        {
+          "title": "GST invoice",
+          "body": "We issue a GST invoice for every payment."
+        },
+        {
+          "title": "Refunds",
+          "body": "Cancel before design work starts and we refund what you paid. See our refund policy for details."
+        }
+      ],
+      "split": {
+        "booking": "when you book",
+        "before": "before the invites go out"
+      }
+    },
+    "guarantees": {
+      "items": [
+        {
+          "title": "Your link stays live",
+          "body": "Your invite page stays online for at least a year after the wedding."
+        },
+        {
+          "title": "A real person replies",
+          "body": "Someone from our team replies on WhatsApp within 30 minutes, 10 AM to 8 PM."
+        }
+      ]
+    },
+    "ctaTitle": "Not sure which plan fits?",
+    "ctaBody": "Tell us your guest count and functions, and we'll suggest the right plan on WhatsApp.",
+    "plannersLabel": "For wedding planners:",
+    "termsTitle": "Payment and promises"
+  },
+  "how": {
+    "title": "From your guest list to a full house",
+    "intro": "You tell us about your wedding once. We design the invite, send it to every guest, remind them before each function and keep the count, so you can enjoy the run-up instead of chasing replies.",
+    "jump": {
+      "label": "On this page",
+      "family": "Your part",
+      "journey": "What guests see",
+      "channels": "How it reaches them",
+      "needs": "What to send us"
+    },
+    "family": {
+      "title": "Your part takes four messages",
+      "intro": "Everything happens in one WhatsApp chat with our team. This is how a typical wedding goes.",
+      "stepLabel": "Step {n}",
+      "example": "Example chat",
+      "sheetName": "Guest list.xlsx",
+      "sheetMeta": "Excel sheet",
+      "items": [
+        {
+          "title": "Share your details",
+          "body": "Message us on WhatsApp with your names, dates, functions and rough guest count. We suggest a plan and designs that fit.",
+          "from": "family",
+          "message": "Hi! Our wedding is in Nashik this November: Haldi, Mehendi and Sangeet, the wedding and a reception. About 400 guests."
+        },
+        {
+          "title": "Approve your design",
+          "body": "We design your card, video or invite page in your languages. You review it, and we make the changes your plan includes before anything goes out.",
+          "from": "us",
+          "attachment": "design",
+          "message": "Here's the first draft of your invite. Tell us what you'd like changed."
+        },
+        {
+          "title": "Send your guest list",
+          "body": "Share it as Excel, a Google Sheet or a typed list. We check the numbers and group guests by side and function.",
+          "from": "family",
+          "attachment": "sheet",
+          "message": "Here's our guest list."
+        },
+        {
+          "title": "Relax while we send",
+          "body": "We send the invites, remind guests before each function and keep your headcount up to date until the day.",
+          "from": "us",
+          "message": "All invites are delivered. 287 guests have replied so far, and the Haldi reminders go out tomorrow morning."
+        }
+      ]
+    },
+    "journey": {
+      "title": "What each guest sees",
+      "intro": "Here is what happens on each guest's phone, and what you see at the same moment.",
+      "hostLabel": "What you see",
+      "items": [
+        {
+          "title": "Invite on WhatsApp",
+          "guest": "The invite arrives on WhatsApp from our business number, with your card or video and a personal greeting.",
+          "host": "Sent and delivered counts for every guest."
+        },
+        {
+          "title": "Your invite page",
+          "guest": "One tap opens your invite page: functions, dates, venues with map links, your story and photos.",
+          "host": "Who has opened the invite."
+        },
+        {
+          "title": "Reply for each function",
+          "guest": "Guests say yes or no for each function and how many are coming, in a few taps.",
+          "host": "A live headcount for every function, ready for the caterer."
+        },
+        {
+          "title": "Reminders before the day",
+          "guest": "A WhatsApp reminder 24 hours and 2 hours before each function. On Royal Suite, elders who prefer a call also get a short voice call in Marathi or Hindi.",
+          "host": "Who has been reminded and who still hasn't replied."
+        },
+        {
+          "title": "QR entry pass",
+          "guest": "Confirmed guests get a QR pass to show at the gate.",
+          "host": "Arrivals counted at the gate as guests come in."
+        },
+        {
+          "title": "A thank-you afterwards",
+          "guest": "After the wedding, a thank-you message with your photo highlights.",
+          "host": "A final report of who came."
+        }
+      ],
+      "dashboardNote": "What you see depends on your plan.",
+      "comparePlans": "Compare plans",
+      "dashboardCta": "Open the host dashboard demo",
+      "screen": {
+        "joinUs": "Join us for",
+        "directions": "Directions",
+        "passGuests": "4 guests · Wedding",
+        "thanks": "Thank you for celebrating with us! A few moments from {couple}'s wedding."
+      }
+    },
+    "channels": {
+      "title": "WhatsApp first. SMS for the rest. A call for the elders.",
+      "intro": "Every guest gets the invite the way they actually read it.",
+      "items": [
+        {
+          "title": "WhatsApp",
+          "body": "Invites and reminders go out through the official WhatsApp Business API, from one business number, not your personal phone."
+        },
+        {
+          "title": "SMS",
+          "body": "On Premium and Royal Suite, guests who don't use WhatsApp get the invite link by SMS."
+        },
+        {
+          "title": "AI voice calls",
+          "body": "On Royal Suite, a short call in Marathi or Hindi greets elders by name and reminds them of the date, time and venue."
+        }
+      ],
+      "voiceTitle": "Hear a reminder call"
+    },
+    "needs": {
+      "title": "What to send us",
+      "intro": "Send these on WhatsApp whenever you're ready. We'll tell you if anything is missing.",
+      "items": [
+        "Names of the couple and both families",
+        "Dates, times and venues for each function",
+        "Your guest list with phone numbers (Excel, Google Sheet or a typed list)",
+        "The languages you want the invite in",
+        "Photos and your story, if you'd like them on the invite page",
+        "Any colours, styles or designs you love"
+      ],
+      "privacy": "Your guests' phone numbers are used only to send your wedding's messages. We never share them for marketing, and we delete them on request or after the wedding.",
+      "noteTitle": "Our wedding details",
+      "cta": "Send this list on WhatsApp",
+      "messageIntro": "Here are our wedding details:"
+    }
+  },
+  "contact": {
+    "title": "Talk to us",
+    "intro": "WhatsApp is the quickest way to reach us. Send your dates and we'll reply with ideas and a plan that fits.",
+    "whatsappBody": "A real person from our team replies, usually within 30 minutes between 10 AM and 8 PM.",
+    "phone": "Phone and WhatsApp",
+    "email": "Email",
+    "address": "Office",
+    "hours": "Hours",
+    "hoursValue": "Every day, 10 AM to 8 PM",
+    "mapTitle": "Map to the Vivah Sandesh office",
+    "areasTitle": "Where we work",
+    "areasBody": "Our team is in Maharashtra and works with families in Mumbai, Thane, Nashik and Pune. Because everything is digital, we also make invites for weddings anywhere in India and for families abroad.",
+    "todoPhone": "phone number",
+    "todoEmail": "email address",
+    "todoAddress": "office address",
+    "todoMap": "Google Maps embed link for the office",
+    "chat": {
+      "example": "Example chat",
+      "family": "Hi! We're getting married in February in Pune. Can you help with our invites?",
+      "us": "Namaste, and congratulations! Tell us your dates and functions, and we'll suggest designs and a plan that fits."
+    },
+    "cardTagline": "The Digital Wedding Suite"
+  },
+  "footer": {
+    "blurb": "We design your wedding invite, send it to every guest, remind them, and tell you who's coming.",
+    "explore": "Explore",
+    "policies": "Policies",
+    "reachUs": "Reach us",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "refunds": "Refund policy",
+    "rights": "All rights reserved.",
+    "pricesNote": "Prices are per event. GST as applicable.",
+    "todoPhone": "phone number",
+    "todoEmail": "email",
+    "todoAddress": "office address",
+    "todoGst": "GST number"
+  },
+  "notFound": {
+    "title": "This page isn't here",
+    "body": "The link may be old or mistyped. Head back home, or ask us on WhatsApp.",
+    "home": "Go to the home page"
+  },
+  "legal": {
+    "eyebrow": "Policies",
+    "updated": "Last updated: 17 December 2026",
+    "draftNote": "draft, for legal review before launch",
+    "contactHeading": "Contact us",
+    "contactBody": "For questions about this policy, to raise a grievance, or to use any of your rights, write to us or message us on WhatsApp.",
+    "emailLabel": "Email",
+    "addressLabel": "Address",
+    "todoEmail": "email",
+    "todoAddress": "address",
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "To design and send your wedding invitations we handle personal data about you and your guests. This policy explains what we collect, why, and the choices you have, in line with India's Digital Personal Data Protection Act, 2023.",
+      "sections": [
+        {
+          "heading": "Who we are",
+          "paragraphs": [
+            "Vivah Sandesh (\"we\", \"us\") designs digital wedding invitations and sends them to guests by WhatsApp, SMS and voice call. We decide how personal data collected through this website and our services is used, and we are responsible for it.",
+            "When you give us your guest list, we use it only on your instructions and only for your event."
+          ]
+        },
+        {
+          "heading": "What we collect",
+          "list": [
+            "From you: your name, phone number and email; the names of the couple and families; event dates and venues; photos and stories you choose to share; and billing details for GST invoices.",
+            "About your guests, from you: names, phone numbers, the functions they are invited to, and their family side or group.",
+            "From guests: their replies, how many people are coming, meal choices, arrival details if you use the hospitality desk, and when a QR pass is scanned.",
+            "From website visitors: pages visited and buttons clicked, through Google Analytics, and any WhatsApp message you choose to send us."
+          ]
+        },
+        {
+          "heading": "Why we use it",
+          "list": [
+            "To design your invite and build your invite page.",
+            "To send invites, reminders and calls to your guests by WhatsApp, SMS and voice.",
+            "To show you replies and headcounts.",
+            "To take payments and issue GST invoices.",
+            "To answer your questions.",
+            "To understand which pages and designs are useful, so we can improve the website."
+          ],
+          "note": "We do not sell personal data, and we never use your guests' numbers for our own marketing."
+        },
+        {
+          "heading": "Consent",
+          "paragraphs": [
+            "When you share your guest list, you confirm that your guests would expect to hear from you about your wedding and that you may share their contact details with us for that purpose. Every message we send names your family and the event. Any guest can ask us to stop messaging them at any time."
+          ]
+        },
+        {
+          "heading": "Who we share it with",
+          "paragraphs": [
+            "Only the service providers we need, and each gets only what it needs to do its job:"
+          ],
+          "list": [
+            "WhatsApp (Meta) and our WhatsApp Business service provider, to deliver messages.",
+            "SMS and voice-call providers registered on TRAI's DLT platform.",
+            "Our hosting providers, which store your invite page.",
+            "Payment providers, to process payments.",
+            "Google Analytics, for website statistics.",
+            "Government authorities, when the law requires it."
+          ]
+        },
+        {
+          "heading": "How long we keep it",
+          "list": [
+            "Guest phone numbers and replies: deleted on request, or within 90 days after your last function.",
+            "Your invite page: online for at least a year after the wedding, then taken down unless you ask us to keep it.",
+            "Billing records: kept for as long as tax law requires."
+          ]
+        },
+        {
+          "heading": "Your rights",
+          "paragraphs": [
+            "Under the DPDP Act you can ask what personal data we hold about you, ask us to correct or delete it, withdraw consent you gave earlier, and nominate someone to use these rights for you. If you're unhappy with our answer, you can complain to the Data Protection Board of India."
+          ]
+        },
+        {
+          "heading": "Security",
+          "paragraphs": [
+            "Only the team members working on a wedding can see its data. Our website and invite pages use secure (HTTPS) connections, and guest lists are kept in access-controlled systems."
+          ]
+        },
+        {
+          "heading": "Changes to this policy",
+          "paragraphs": [
+            "If we change this policy, we will update the date at the top of this page."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of service",
+      "intro": "These terms apply when you order wedding invitations and messaging services from Vivah Sandesh. By paying the booking amount you agree to them.",
+      "sections": [
+        {
+          "heading": "Our services",
+          "paragraphs": [
+            "We design digital invitations (cards, videos and invite pages), send them to your guests by WhatsApp, SMS and voice call, and track replies, according to the plan and add-ons you choose. Our pricing page lists what each plan includes."
+          ]
+        },
+        {
+          "heading": "Your order",
+          "list": [
+            "Prices are as listed on our pricing page, per event, and GST is charged as applicable.",
+            "We start design once we receive the booking amount and the details we need.",
+            "Delivery times run from when we have all your details.",
+            "Rounds of changes are as listed in your plan. Extra changes, new functions or more guests may cost extra, and we will tell you the price before doing the work."
+          ]
+        },
+        {
+          "heading": "Payment",
+          "paragraphs": [
+            "You pay 50% at booking and 50% before we send the invites to your guests. We issue a GST invoice for every payment."
+          ]
+        },
+        {
+          "heading": "Your content and your guests",
+          "list": [
+            "You confirm that you have the right to use the names, photos, music and other content you give us.",
+            "You confirm that your guests expect to hear from you about the event and that you may share their contact details with us for that purpose.",
+            "For designs that include deities, scripture or rituals, you approve those details before we send anything."
+          ]
+        },
+        {
+          "heading": "Messaging",
+          "paragraphs": [
+            "WhatsApp messages are sent using templates approved by Meta, and SMS and voice calls through DLT-registered routes. Delivery depends on guests' phones and networks. We report delivery status, but we cannot promise that every guest reads every message."
+          ]
+        },
+        {
+          "heading": "Ownership",
+          "paragraphs": [
+            "Your names, photos and story stay yours. The designs, illustrations and code we create stay ours; you may use your finished invite for your event and share it freely. We show your invite in our portfolio only with your written permission."
+          ]
+        },
+        {
+          "heading": "Cancellations and refunds",
+          "paragraphs": [
+            "Our refund policy explains cancellations and refunds."
+          ]
+        },
+        {
+          "heading": "Our responsibility",
+          "paragraphs": [
+            "We take great care with every invite. If something goes wrong because of us, we will fix it quickly. Our total liability for any order is limited to the amount you paid for it."
+          ]
+        },
+        {
+          "heading": "Governing law",
+          "paragraphs": [
+            "These terms are governed by the laws of India, and disputes are subject to the courts of Maharashtra."
+          ]
+        }
+      ]
+    },
+    "refunds": {
+      "title": "Refund policy",
+      "intro": "We want booking with us to feel safe. This policy explains payments, cancellations and refunds for every plan.",
+      "sections": [
+        {
+          "heading": "How payment works",
+          "paragraphs": [
+            "You pay 50% of the package price when you book and the other 50% before we send the invites to your guests. GST is charged as applicable."
+          ]
+        },
+        {
+          "heading": "Cancelling before design starts",
+          "paragraphs": [
+            "If you cancel before our designers start work on your invite, we refund everything you paid."
+          ]
+        },
+        {
+          "heading": "Cancelling after design starts",
+          "paragraphs": [
+            "Once design work has started, the booking amount is not refundable, because our team's time has gone into your invite."
+          ]
+        },
+        {
+          "heading": "After invites are sent",
+          "paragraphs": [
+            "Once invites have gone out to your guests, the order can't be refunded, because the messaging has already been paid for with WhatsApp, SMS and voice providers."
+          ]
+        },
+        {
+          "heading": "If we miss a promise",
+          "paragraphs": [
+            "If we miss your plan's delivery time for reasons within our control, tell us and we will work with you to make it right."
+          ]
+        },
+        {
+          "heading": "How refunds are paid",
+          "paragraphs": [
+            "Refunds go back to the original payment method within 7 to 10 working days of approval."
+          ]
+        }
+      ]
+    }
+  },
+  "demo": {
+    "metaTitle": "{name} demo invite",
+    "metaDescription": "Tap open a working {name} wedding invite: countdown, functions with maps, RSVP, music and shagun QR.",
+    "badge": "Demo invite",
+    "tapToOpen": "Tap to open",
+    "skip": "Skip",
+    "shubhVivah": "Shubh Vivah",
+    "brideOf": "Daughter of {parents}, {place}",
+    "groomOf": "Son of {parents}, {place}",
+    "countdownTitle": "Counting down to the big day",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Mins",
+    "seconds": "Secs",
+    "celebrated": "The celebrations have begun!",
+    "eventsTitle": "Join us for",
+    "dress": "Dress code",
+    "directions": "Get directions",
+    "rsvpTitle": "Will you join us?",
+    "rsvpIntro": "Let the families know which functions you'll attend.",
+    "rsvpName": "Your name",
+    "rsvpAttending": "Which functions will you attend?",
+    "rsvpGuests": "How many of you?",
+    "rsvpMeal": "Meal",
+    "meals": {
+      "veg": "Vegetarian",
+      "jain": "Jain"
+    },
+    "rsvpMessage": "A note for the couple (optional)",
+    "rsvpSubmit": "Send my reply",
+    "rsvpDemoNote": "This is a demo. Nothing you type is saved or sent.",
+    "rsvpThanks": "Thank you, {name}!",
+    "rsvpThanksBody": "In a real invite, the family would now see your reply on their dashboard.",
+    "rsvpAgain": "Change my reply",
+    "shagunTitle": "Shagun",
+    "shagunBody": "Sending your blessings from afar? Families can add a UPI QR code for shagun.",
+    "shagunQrLabel": "Sample shagun QR code",
+    "shagunDemo": "Sample only: in this demo the QR opens this design's page. A real invite shows the family's UPI ID.",
+    "musicOn": "Play music",
+    "musicOff": "Turn music off",
+    "examplesNote": "Names, families and venues in this demo are examples.",
+    "madeBy": "Made by Vivah Sandesh",
+    "getThisDesign": "Get {name} for your wedding"
+  },
+  "templatePage": {
+    "metaTitle": "{name} wedding invite",
+    "breadcrumb": "Breadcrumb",
+    "title": "{name} wedding invite",
+    "languages": "Languages",
+    "traditions": "Suits",
+    "previewTitle": "Live demo of the {name} invite",
+    "previewHint": "Tap the phone to open the demo invite.",
+    "noDemoYet": "Sample preview. A live demo of this design is coming soon.",
+    "openFullScreen": "Open the demo full screen",
+    "formTitle": "Make it yours",
+    "formIntro": "Type your names and date to see them in the demo, then send the details to us on WhatsApp.",
+    "formIntroNoDemo": "Send us your names, date and city on WhatsApp and we'll design it for you.",
+    "bride": "Bride's name",
+    "groom": "Groom's name",
+    "date": "Wedding date",
+    "city": "City",
+    "functions": "Functions",
+    "privacyNote": "Nothing you type here is saved. It only goes into the preview and your WhatsApp message.",
+    "showNames": "Show my names in the demo",
+    "makeItMine": "Make it mine on WhatsApp",
+    "waMakeItMine": "I'd like this design for our wedding.",
+    "waNames": "Names: {names}",
+    "waDate": "Date: {date}",
+    "waCity": "City: {city}",
+    "waEvents": "Functions: {events}",
+    "includedTitle": "What's included",
+    "includedIntro": "This design is available from the {plan} plan:",
+    "comparePlans": "Compare all plans",
+    "functionsTitle": "Made for these functions",
+    "functionsNote": "Need another function, like a puja, a Walima or a Satyanarayan katha? We design a matching card for it.",
+    "relatedTitle": "You may also like",
+    "ctaTitle": "Questions about this design?",
+    "ctaBody": "Ask us on WhatsApp about colours, languages, changes or timing.",
+    "perEvent": "per event",
+    "askPrice": "ask us for the price"
+  },
+  "dashboardDemo": {
+    "title": "See who's coming, function by function",
+    "intro": "This is the live dashboard families get. Everything below is sample data for the demo wedding of {couple}.",
+    "header": "{couple} · wedding dashboard",
+    "sampleBadge": "Sample data",
+    "kpiInvited": "Guests invited",
+    "kpiInvitedSub": "households on the guest list",
+    "kpiDelivered": "Invites delivered",
+    "kpiDeliveredSub": "{pct} of invites",
+    "kpiRead": "Invites read",
+    "kpiReadSub": "{pct} opened on WhatsApp",
+    "kpiComing": "Coming to the wedding",
+    "kpiComingSub": "people, from {yes} households",
+    "deliveryTitle": "Delivery and reach",
+    "deliverySub": "Invites and reminders that reached guests",
+    "delivery": {
+      "waDelivered": "WhatsApp delivered",
+      "waRead": "WhatsApp read",
+      "smsDelivered": "SMS delivered",
+      "voiceAnswered": "Voice calls answered"
+    },
+    "ofTotal": "{count} of {total}",
+    "measure": "Measure",
+    "countCol": "Count",
+    "shareCol": "Share",
+    "rsvpTitle": "Replies by function",
+    "rsvpSub": "Households invited to each function",
+    "legend": "Legend",
+    "coming": "Coming",
+    "notComing": "Can't come",
+    "awaiting": "Awaiting reply",
+    "households": "{count, plural, one {# household} other {# households}}",
+    "axisLabel": "Households",
+    "headcountTitle": "Headcount for the caterer",
+    "headcountSub": "People attending each function, by meal",
+    "function": "Function",
+    "people": "People",
+    "veg": "Veg",
+    "jain": "Jain",
+    "recentTitle": "Latest replies",
+    "family": "{name} family",
+    "minutesAgo": "{count, plural, one {# min ago} other {# mins ago}}",
+    "peopleCount": "{count, plural, =0 {none} one {# person} other {# people}}",
+    "showTable": "Show as a table",
+    "note": "RSVP tracking comes with every plan, from a basic RSVP link on Essential to live headcounts for every function. Ask us which view suits your wedding.",
+    "comparePlans": "Compare what each plan includes",
+    "ctaTitle": "Want this for your wedding?",
+    "ctaBody": "Ask us on WhatsApp which dashboard view comes with each plan.",
+    "browserAddress": "vivahsandesh.com · your wedding dashboard (sample)"
+  },
+  "media": {
+    "voiceLanguage": "Language of the call",
+    "voiceLang": {
+      "mr": "मराठी",
+      "hi": "हिंदी"
+    },
+    "voiceLength": "About 15 seconds",
+    "playVoice": "Play the {language} reminder call",
+    "pause": "Pause",
+    "voiceCaption": "A sample reminder call to a grandparent",
+    "voiceComingSoon": "Recording coming soon. Here is the script.",
+    "transcript": "What the call says",
+    "playVideo": "Play {title}",
+    "videoComingSoon": "Video coming soon"
+  },
+  "videos": {
+    "title": "Video invites, made from your story",
+    "intro": "Illustrated and cinematic video invites in your languages, cut for WhatsApp and Instagram, in the same style as your invite page.",
+    "showreel": "Our showreel",
+    "showreelBody": "Thirty seconds of the styles we make, from illustrated stories to caricatures and save-the-date reels.",
+    "book": "Book a video",
+    "bookMessage": "I'd like to book a video invite.",
+    "styles": {
+      "title": "Pick the feel of your film",
+      "intro": "Every video is drawn for your families, not a stock template with the names swapped in.",
+      "illustrated": {
+        "name": "Illustrated story",
+        "body": "Your story in painted scenes: the families, the functions and the day, ending on your invite."
+      },
+      "caricature": {
+        "name": "Caricature",
+        "body": "A playful drawn version of the two of you, 60 to 90 seconds, made for sharing."
+      },
+      "saveTheDate": {
+        "name": "Save-the-date reel",
+        "body": "A 15 to 30 second reel for WhatsApp status and Instagram, sent before the invite."
+      },
+      "posterNote": "The pictures above are sample artwork until the finished videos are added."
+    },
+    "needs": {
+      "title": "Send us these",
+      "items": [
+        "Five to fifteen photos of the two of you, and of the families if you'd like them in the film",
+        "A few lines on how you met, or the story you want told",
+        "The kind of music you like",
+        "Names, dates and functions, as they should appear",
+        "The languages for the text: English, Marathi, Hindi or more"
+      ],
+      "listLabel": "Shot list",
+      "scene": "Scene {n}"
+    },
+    "prices": {
+      "title": "How to get a video",
+      "items": [
+        {
+          "name": "Animated cards",
+          "price": "In Premium",
+          "body": "Animated invitation cards for every function."
+        },
+        {
+          "name": "AI video invitation",
+          "price": "In Royal Suite",
+          "body": "A video invite made for your families."
+        },
+        {
+          "name": "Video caricature",
+          "price": "Add-on",
+          "body": "A playful drawn video of the two of you."
+        },
+        {
+          "name": "Wedding content creation",
+          "price": "₹35,000",
+          "body": "20 reels, 2 days of coverage, live stories and highlights, all raw footage, and Mehndi and Sangeet coverage."
+        }
+      ],
+      "note": "Ask us for timelines: they depend on your photos, functions and dates."
+    },
+    "ctaTitle": "Let's make your film",
+    "ctaBody": "Send us a few photos and your dates on WhatsApp and we'll suggest a style."
+  },
+  "about": {
+    "title": "We carry your wedding message to every guest",
+    "intro": "Vivah Sandesh means “wedding message”. We're a studio in Maharashtra that designs invites, sends them to every guest and tells families who's coming.",
+    "story": {
+      "title": "Why we started",
+      "paragraphs": [
+        "Inviting guests is one of the most personal parts of a wedding, and one of the most tiring. Families design a card, forward it one by one, chase replies and still don't know how many plates to order.",
+        "We started Vivah Sandesh to take that work off the family: an invite that looks made for you, sent to every guest from one number, reminders before each function, and a live count of who's coming."
+      ],
+      "todo": "the founder's story, in their own words"
+    },
+    "team": {
+      "title": "The team",
+      "body": "Designers, a dedicated manager for every Royal Suite wedding, and the people who answer your WhatsApp.",
+      "todo": "team names and photos"
+    },
+    "values": {
+      "title": "How we work",
+      "items": [
+        {
+          "title": "Family first",
+          "body": "We write for parents and grandparents as much as for the couple, and we reply like family, on WhatsApp."
+        },
+        {
+          "title": "Your language",
+          "body": "Marathi, Hindi and English invites that look as finished in Devanagari as in English."
+        },
+        {
+          "title": "Your guests' privacy",
+          "body": "Guest numbers are used only for your wedding's messages, and deleted afterwards."
+        },
+        {
+          "title": "Only real numbers",
+          "body": "We show results we can prove. Until then, we'd rather show you a working demo."
+        }
+      ]
+    },
+    "meaning": {
+      "words": [
+        {
+          "word": "विवाह",
+          "reading": "Vivah",
+          "gloss": "wedding"
+        },
+        {
+          "word": "संदेश",
+          "reading": "Sandesh",
+          "gloss": "message"
+        }
+      ]
+    }
+  },
+  "faq": {
+    "title": "Questions families ask us",
+    "intro": "Can't find your answer? Ask us on WhatsApp and a real person will reply.",
+    "groups": [
+      {
+        "title": "Ordering and timing",
+        "items": [
+          {
+            "q": "How do we start?",
+            "a": "Message us on WhatsApp with your names, dates, functions and a rough guest count. We suggest a plan and designs, and start once you've paid the booking amount."
+          },
+          {
+            "q": "How long does it take?",
+            "a": "It depends on the design and how many functions you have. We confirm your delivery date when you book, and can move faster if your dates are close."
+          },
+          {
+            "q": "Can we see a design before we pay?",
+            "a": "Yes. Tap open the live demos on our site and try them with your own names. Once you book, we share a first draft for your approval before anything is sent."
+          },
+          {
+            "q": "We're wedding planners. Do you work with us?",
+            "a": "Yes. Setup is complimentary for registered wedding planners, and you can run many weddings with us at once."
+          }
+        ]
+      },
+      {
+        "title": "Design and languages",
+        "items": [
+          {
+            "q": "Can we ask for changes?",
+            "a": "Yes. Essential includes one design revision, and you can add more revisions to any plan."
+          },
+          {
+            "q": "Which languages do you work in?",
+            "a": "English, Hindi, Marathi and more, on the invite, the microsite and the voice calls."
+          },
+          {
+            "q": "Can you design something that isn't in your gallery?",
+            "a": "Yes. We design from scratch, from royal burgundy and gold to modern minimal, for every tradition."
+          },
+          {
+            "q": "Our invite includes a deity or a ritual. How do you handle that?",
+            "a": "We draw deities, scripture and rituals only as your family describes them, and you approve those details before anything is sent."
+          }
+        ]
+      },
+      {
+        "title": "Sending and replies",
+        "items": [
+          {
+            "q": "How do guests reply?",
+            "a": "Each guest opens the invite on WhatsApp, taps through to your wedding page and replies for each function, with guest count and meal choice. You see it all live."
+          },
+          {
+            "q": "What about guests who don't use WhatsApp?",
+            "a": "Premium and Royal Suite add SMS. Royal Suite adds AI voice calls that greet each guest by name, ideal for elders."
+          },
+          {
+            "q": "Can you reach guests abroad?",
+            "a": "Yes. WhatsApp invites reach guests anywhere in the world instantly, and your microsite can carry travel details."
+          },
+          {
+            "q": "Do you send reminders?",
+            "a": "Yes. Automated alerts go out 24 hours and 2 hours before each function, and Royal Suite adds AI voice reminder calls."
+          }
+        ]
+      },
+      {
+        "title": "Payments and refunds",
+        "items": [
+          {
+            "q": "How do we pay?",
+            "a": "50% when you book and 50% before we send the invites to your guests. We issue a GST invoice for every payment, and GST is charged as applicable."
+          },
+          {
+            "q": "What if we need to cancel?",
+            "a": "If you cancel before our designers start work, we refund what you paid. Our refund policy has the details."
+          }
+        ]
+      },
+      {
+        "title": "Privacy",
+        "items": [
+          {
+            "q": "What happens to our guests' phone numbers?",
+            "a": "We use them only to send your wedding's invites and reminders. We never sell them or use them for marketing, and we delete them after the wedding on request."
+          },
+          {
+            "q": "How long does our invite page stay online?",
+            "a": "At least a year after the wedding, so families can come back to it."
+          }
+        ]
+      }
+    ],
+    "ctaTitle": "Still have a question?",
+    "ctaBody": "Ask us on WhatsApp. A real person replies, usually within 30 minutes between 10 AM and 8 PM.",
+    "topicsLabel": "Topics"
+  },
+  "realWeddings": {
+    "eyebrow": "Real weddings",
+    "title": "Invites we've made for real families",
+    "intro": "Each story shows the live invite, the video and what the family asked us for.",
+    "emptyTitle": "Stories coming soon",
+    "emptyBody": "We share a wedding here only with the couple's written permission. While we wait for the first ones, tap open our live demos below: they work just like a real invite.",
+    "demosTitle": "Live demo invites",
+    "storyTitle": "{couple}: real wedding",
+    "viewInvite": "View their live invite",
+    "videoTitle": "{couple}'s video invite"
+  }
+}

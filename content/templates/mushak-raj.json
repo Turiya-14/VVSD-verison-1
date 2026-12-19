@@ -1,0 +1,30 @@
+{
+  "slug": "mushak-raj",
+  "order": 10,
+  "name": {
+    "en": "Mushak Raj",
+    "mr": "मूषकराज"
+  },
+  "description": {
+    "en": "Ganesha's messenger carries your invitation on a scroll, with temple steps behind. Made with the family's approval of every detail.",
+    "mr": "बाप्पाचा लाडका मूषकराज तुमचं आमंत्रण घेऊन येतो. प्रत्येक तपशील कुटुंबाच्या संमतीने."
+  },
+  "traditions": [
+    "marathi"
+  ],
+  "style": "illustrated",
+  "events": [
+    "wedding",
+    "engagement"
+  ],
+  "languages": [
+    "mr",
+    "hi",
+    "en"
+  ],
+  "plan": "essential",
+  "badges": [],
+  "previewVideo": null,
+  "poster": "/templates/mushak-raj.webp",
+  "demoUrl": null
+}

@@ -1,0 +1,78 @@
+{
+  "_note": "Fictional couple shared by every demo invite (/demo/<style>). Names, families and venues are examples. TODO(Viraj): pick the demo couple's names. The demo rolls weddingDate forward a year at a time once it has passed.",
+  "bride": { "en": "Aarya", "mr": "आर्या", "hi": "आर्या" },
+  "groom": { "en": "Rohan", "mr": "रोहन", "hi": "रोहन" },
+  "brideFamily": {
+    "parents": {
+      "en": "Mrs. Sunita & Mr. Prakash Joshi",
+      "mr": "सौ. सुनीता व श्री. प्रकाश जोशी",
+      "hi": "श्रीमती सुनीता एवं श्री प्रकाश जोशी"
+    },
+    "place": { "en": "Nashik", "mr": "नाशिक", "hi": "नासिक" }
+  },
+  "groomFamily": {
+    "parents": {
+      "en": "Mrs. Meera & Mr. Vinay Deshmukh",
+      "mr": "सौ. मीरा व श्री. विनय देशमुख",
+      "hi": "श्रीमती मीरा एवं श्री विनय देशमुख"
+    },
+    "place": { "en": "Pune", "mr": "पुणे", "hi": "पुणे" }
+  },
+  "invocation": { "en": "Shri Ganeshaya Namah", "mr": "॥ श्री गणेशाय नमः ॥", "hi": "॥ श्री गणेशाय नमः ॥" },
+  "invitation": {
+    "en": "With the blessings of our elders, we joyfully invite you and your family to celebrate the wedding of our children.",
+    "mr": "ज्येष्ठांच्या आशीर्वादाने, आमच्या मुलांच्या शुभविवाह सोहळ्यास आपण सहकुटुंब सहपरिवार उपस्थित राहावे, ही आग्रहाची विनंती.",
+    "hi": "बड़ों के आशीर्वाद से, हमारे बच्चों के शुभ विवाह के पावन अवसर पर आप सपरिवार सादर आमंत्रित हैं।"
+  },
+  "weddingDate": "2027-11-28",
+  "events": [
+    {
+      "id": "haldi",
+      "dayOffset": -1,
+      "time": "10:00",
+      "name": { "en": "Haldi", "mr": "हळद", "hi": "हल्दी" },
+      "venue": { "en": "At the Joshi home", "mr": "जोशी निवास", "hi": "जोशी निवास" },
+      "area": { "en": "Gangapur Road, Nashik", "mr": "गंगापूर रोड, नाशिक", "hi": "गंगापुर रोड, नासिक" },
+      "mapQuery": "Gangapur Road, Nashik",
+      "dress": { "en": "Wear yellow", "mr": "पिवळा पोशाख", "hi": "पीले कपड़े पहनें" }
+    },
+    {
+      "id": "mehendi",
+      "dayOffset": -1,
+      "time": "17:00",
+      "name": { "en": "Mehendi & Sangeet", "mr": "मेहंदी व संगीत", "hi": "मेहंदी और संगीत" },
+      "venue": { "en": "Garden courtyard, Joshi home", "mr": "बगीच्यातील अंगण, जोशी निवास", "hi": "बगीचे का आँगन, जोशी निवास" },
+      "area": { "en": "Gangapur Road, Nashik", "mr": "गंगापूर रोड, नाशिक", "hi": "गंगापुर रोड, नासिक" },
+      "mapQuery": "Gangapur Road, Nashik",
+      "dress": { "en": "Green and pink", "mr": "हिरवा आणि गुलाबी", "hi": "हरा और गुलाबी" }
+    },
+    {
+      "id": "wedding",
+      "dayOffset": 0,
+      "time": "11:45",
+      "name": { "en": "Wedding", "mr": "शुभविवाह", "hi": "शुभ विवाह" },
+      "venue": { "en": "Wedding lawns", "mr": "विवाह लॉन्स", "hi": "विवाह लॉन" },
+      "area": { "en": "Trimbak Road, Nashik", "mr": "त्र्यंबक रोड, नाशिक", "hi": "त्र्यंबक रोड, नासिक" },
+      "mapQuery": "Trimbak Road, Nashik",
+      "dress": { "en": "Traditional", "mr": "पारंपरिक पोशाख", "hi": "पारंपरिक परिधान" }
+    },
+    {
+      "id": "reception",
+      "dayOffset": 0,
+      "time": "19:30",
+      "name": { "en": "Reception", "mr": "स्वागत समारंभ", "hi": "स्वागत समारोह" },
+      "venue": { "en": "Banquet hall", "mr": "मंगल कार्यालय", "hi": "बैंक्वेट हॉल" },
+      "area": { "en": "College Road, Nashik", "mr": "कॉलेज रोड, नाशिक", "hi": "कॉलेज रोड, नासिक" },
+      "mapQuery": "College Road, Nashik",
+      "dress": { "en": "Festive evening wear", "mr": "समारंभाचा पोशाख", "hi": "उत्सव के परिधान" }
+    }
+  ],
+  "rsvp": {
+    "meals": ["veg", "jain"],
+    "maxGuests": 8
+  },
+  "shagun": {
+    "upiId": null,
+    "_note": "Real invites show the family's UPI ID here. Demos never carry a payable UPI ID."
+  }
+}

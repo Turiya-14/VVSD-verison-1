@@ -1,0 +1,39 @@
+{
+  "slug": "vintage-sketch",
+  "order": 4,
+  "name": {
+    "en": "Vintage Sketch",
+    "mr": "व्हिंटेज स्केच"
+  },
+  "description": {
+    "en": "Ink linework on sepia paper with emphatic dates. A keepsake look that suits every community.",
+    "mr": "जुन्या कागदावर शाईची रेखाटनं आणि ठळक तारखा. प्रत्येक समाजाला शोभेल असं आठवणीत राहणारं डिझाइन."
+  },
+  "traditions": [
+    "marathi",
+    "hindu-north",
+    "gujarati",
+    "south-indian",
+    "muslim",
+    "sikh",
+    "christian"
+  ],
+  "style": "illustrated",
+  "events": [
+    "wedding",
+    "engagement",
+    "save-the-date"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "essential",
+  "badges": [
+    "new"
+  ],
+  "previewVideo": null,
+  "poster": "/templates/vintage-sketch.webp",
+  "demoUrl": "/demo/vintage-sketch"
+}

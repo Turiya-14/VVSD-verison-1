@@ -1,0 +1,37 @@
+{
+  "slug": "royal-red-gold",
+  "order": 2,
+  "name": {
+    "en": "Royal Red & Gold",
+    "mr": "रॉयल लाल आणि सोनेरी"
+  },
+  "description": {
+    "en": "Brass lamps frame a bold date block in oxblood and gold. The look most traditional families expect.",
+    "mr": "पितळी समया, ठळक तारीख आणि लाल-सोनेरी रंग. पारंपरिक घरांना हवा तसा थाट."
+  },
+  "traditions": [
+    "hindu-north",
+    "marathi",
+    "sikh",
+    "gujarati"
+  ],
+  "style": "royal",
+  "events": [
+    "wedding",
+    "haldi",
+    "mehendi",
+    "sangeet"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "essential",
+  "badges": [
+    "trending"
+  ],
+  "previewVideo": null,
+  "poster": "/templates/royal-red-gold.webp",
+  "demoUrl": "/demo/royal-red-gold"
+}

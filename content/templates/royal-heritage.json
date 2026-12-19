@@ -1,0 +1,31 @@
+{
+  "slug": "royal-heritage",
+  "order": 8,
+  "name": {
+    "en": "Royal Heritage",
+    "mr": "रॉयल हेरिटेज"
+  },
+  "description": {
+    "en": "A painted folio with a botanical border in pine green and red. Stately and crafted.",
+    "mr": "हिरव्या आणि लाल रंगातील नक्षीदार किनार असलेलं चित्रपान. राजेशाही आणि कलात्मक."
+  },
+  "traditions": [
+    "hindu-north",
+    "gujarati",
+    "marathi"
+  ],
+  "style": "royal",
+  "events": [
+    "wedding"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "premium",
+  "badges": [],
+  "previewVideo": null,
+  "poster": "/templates/royal-heritage.webp",
+  "demoUrl": null
+}

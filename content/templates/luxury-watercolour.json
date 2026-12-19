@@ -1,0 +1,35 @@
+{
+  "slug": "luxury-watercolour",
+  "order": 6,
+  "name": {
+    "en": "Luxury Watercolour",
+    "mr": "लक्झरी वॉटरकलर"
+  },
+  "description": {
+    "en": "Soft washes and white florals with quiet type. Refined, and loved by families abroad.",
+    "mr": "हलक्या जलरंगातील फुलं आणि शांत अक्षरं. नेमकं, देखणं, आणि परदेशातील नातेवाईकांनाही आवडणारं."
+  },
+  "traditions": [
+    "hindu-north",
+    "marathi",
+    "gujarati",
+    "south-indian",
+    "christian"
+  ],
+  "style": "floral",
+  "events": [
+    "wedding",
+    "reception",
+    "save-the-date"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "premium",
+  "badges": [],
+  "previewVideo": null,
+  "poster": "/templates/luxury-watercolour.webp",
+  "demoUrl": null
+}

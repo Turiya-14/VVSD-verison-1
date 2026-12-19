@@ -1,0 +1,35 @@
+{
+  "slug": "lavender-aesthetic",
+  "order": 7,
+  "name": {
+    "en": "Lavender Aesthetic",
+    "mr": "लॅव्हेंडर एस्थेटिक"
+  },
+  "description": {
+    "en": "Hanging lanterns over a flower pavilion in lilac and sage. Lovely for evening functions, Nikah and Walima.",
+    "mr": "लिलाक आणि हिरव्या छटांत फुलांचा मंडप आणि वर झुलणारे कंदील. संध्याकाळचे कार्यक्रम, निकाह आणि वलीमासाठी सुंदर."
+  },
+  "traditions": [
+    "muslim",
+    "marathi",
+    "hindu-north",
+    "christian"
+  ],
+  "style": "floral",
+  "events": [
+    "wedding",
+    "reception",
+    "engagement",
+    "sangeet"
+  ],
+  "languages": [
+    "en",
+    "mr",
+    "hi"
+  ],
+  "plan": "essential",
+  "badges": [],
+  "previewVideo": null,
+  "poster": "/templates/lavender-aesthetic.webp",
+  "demoUrl": null
+}

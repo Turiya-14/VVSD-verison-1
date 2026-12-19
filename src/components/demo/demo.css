@@ -1,0 +1,366 @@
+/* Demo invites (/demo/<style>). Colours come from the theme's --d-* variables. */
+
+html:has(.intro) {
+  overflow: hidden;
+}
+
+.demo {
+  /* Invite fonts; Eczar covers Devanagari names and text. */
+  --font-serif: var(--font-cormorant), var(--font-eczar), Georgia, serif;
+  --font-script: var(--font-great-vibes), var(--font-eczar), cursive;
+  min-height: 100svh;
+  background: var(--d-bg2);
+  color: var(--d-ink);
+}
+
+/* Font trial (Royal Red & Gold only): Bodoni Moda replaces Cormorant and Great Vibes; Manrope for details. */
+.demo.type-trial {
+  --font-serif: var(--font-bodoni), var(--font-tiro-mr), Georgia, serif;
+  --font-script: var(--font-bodoni), var(--font-tiro-mr), Georgia, serif;
+  font-family: var(--font-manrope), var(--font-noto-deva), system-ui, sans-serif;
+}
+/* Where Great Vibes was (the ampersand, "Shubh Vivah"): Bodoni italic at 600 instead of a script. */
+.demo.type-trial .font-script {
+  font-style: italic;
+  font-weight: 600;
+}
+.demo.type-trial :is(:lang(mr), :lang(hi)):is(h1, h2, h3, p) {
+  line-height: 1.5;
+}
+
+/* Phone-width column; on wide screens the theme's darker tone frames it. */
+.demo-col {
+  position: relative;
+  max-width: 440px;
+  margin: 0 auto;
+  background: var(--d-bg);
+  box-shadow: 0 0 60px rgb(0 0 0 / 0.14);
+}
+
+.demo-bar {
+  background: color-mix(in srgb, var(--d-bg) 88%, transparent);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--d-line);
+}
+
+.d-card {
+  border: 1px solid var(--d-line);
+  background: var(--d-surface);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+}
+
+.d-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+  border-radius: 999px;
+  padding: 0.65rem 1.4rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  background: var(--d-accent);
+  color: var(--d-on-accent);
+}
+
+.d-field {
+  width: 100%;
+  border: 1px solid var(--d-line);
+  border-radius: 0.6rem;
+  background: var(--d-field);
+  color: var(--d-ink);
+  padding: 0.6rem 0.75rem;
+}
+
+.d-field:focus-visible,
+.d-btn:focus-visible {
+  outline: 3px solid var(--d-accent);
+  outline-offset: 2px;
+}
+
+.outline-numeral {
+  color: transparent;
+  -webkit-text-stroke: 2px var(--d-accent);
+}
+
+/* ---------------- tap-to-open intro ---------------- */
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--d-bg);
+  color: var(--d-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.intro-hint {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 9%;
+  z-index: 5;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  animation: hint-pulse 2.2s ease-in-out infinite;
+}
+
+.intro-seal {
+  position: relative;
+  z-index: 3;
+}
+
+.intro.is-opening {
+  animation: intro-out var(--intro-ms) ease forwards;
+}
+.intro.is-opening .intro-hint {
+  animation: none;
+  opacity: 0.6;
+}
+.intro.is-opening .intro-seal {
+  animation: seal-out calc(var(--intro-ms) * 0.45) ease forwards;
+}
+
+@keyframes intro-out {
+  0%,
+  78% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes hint-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+@keyframes seal-out {
+  to {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+}
+
+/* Pastel Floral: the curtain parts and lifts */
+.intro-curtain {
+  background: #f7f1e8;
+}
+.curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 51%;
+  background: repeating-linear-gradient(90deg, #e8b4b8 0 18px, #f2cdd0 18px 30px, #dfa3a9 30px 44px);
+  box-shadow: inset 0 -40px 60px rgb(0 0 0 / 0.08);
+}
+.curtain-l {
+  left: 0;
+  transform-origin: top left;
+}
+.curtain-r {
+  right: 0;
+  transform-origin: top right;
+}
+.intro-curtain.is-opening .curtain-l {
+  animation: curtain-l var(--intro-ms) cubic-bezier(0.6, 0, 0.3, 1) forwards;
+}
+.intro-curtain.is-opening .curtain-r {
+  animation: curtain-r var(--intro-ms) cubic-bezier(0.6, 0, 0.3, 1) forwards;
+}
+@keyframes curtain-l {
+  to {
+    transform: translateX(-88%) scaleY(0.7) skewX(5deg);
+  }
+}
+@keyframes curtain-r {
+  to {
+    transform: translateX(88%) scaleY(0.7) skewX(-5deg);
+  }
+}
+
+/* Royal Red & Gold: the lamps light one by one */
+.intro-lamps {
+  background: radial-gradient(circle at 50% 50%, #3a1311, #1e0907);
+  color: #f0d9a7;
+}
+.intro-lamps .lamp-flame {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.intro-lamps.is-opening .lamp-flame {
+  animation: lamp-on 0.35s ease-out forwards;
+  animation-delay: calc(var(--i) * 150ms);
+}
+.intro-lamps .lamp-glow {
+  opacity: 0;
+}
+.intro-lamps.is-opening .lamp-glow {
+  animation: lamp-glow-on 0.6s ease-out forwards;
+  animation-delay: calc(var(--i) * 150ms);
+}
+@keyframes lamp-glow-on {
+  to {
+    opacity: 0.45;
+  }
+}
+.intro-lamps::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 58%, rgb(255 190 90 / 0.5), transparent 62%);
+  opacity: 0;
+  pointer-events: none;
+}
+.intro-lamps.is-opening::after {
+  animation: lamps-glow var(--intro-ms) ease forwards;
+}
+@keyframes lamp-on {
+  from {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes lamps-glow {
+  45% {
+    opacity: 0;
+  }
+  85%,
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Royal Palace: the carved gate swings open */
+.intro-gate {
+  background: #3b2a1e;
+  perspective: 1400px;
+}
+.gate-door {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  overflow: hidden;
+  background: linear-gradient(#a3713f, #7a5230);
+  border: 8px solid #5e3e22;
+  box-shadow: inset 0 0 40px rgb(0 0 0 / 0.35);
+}
+.gate-l {
+  left: 0;
+  transform-origin: left center;
+  border-right-width: 3px;
+}
+.gate-r {
+  right: 0;
+  transform-origin: right center;
+  border-left-width: 3px;
+}
+.intro-gate .intro-hint,
+.intro-lamps .intro-hint {
+  color: #fbf0d9;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 0.6);
+}
+.intro-gate.is-opening .gate-l {
+  animation: gate-l var(--intro-ms) cubic-bezier(0.5, 0, 0.3, 1) forwards;
+}
+.intro-gate.is-opening .gate-r {
+  animation: gate-r var(--intro-ms) cubic-bezier(0.5, 0, 0.3, 1) forwards;
+}
+.intro-gate.is-opening .gate-frame p {
+  transition: opacity 0.3s;
+  opacity: 0;
+}
+@keyframes gate-l {
+  to {
+    transform: rotateY(-105deg);
+  }
+}
+@keyframes gate-r {
+  to {
+    transform: rotateY(105deg);
+  }
+}
+
+/* Vintage Sketch: the seal lifts and the ink draws in */
+.intro-ink {
+  background: #f2eadd;
+}
+.intro-ink .ink-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+.intro-ink.is-opening .ink-path {
+  animation: ink-draw calc(var(--intro-ms) * 0.7) ease 0.15s forwards;
+}
+@keyframes ink-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Animated Story: the doors open, the room glows, we step inside */
+.intro-story {
+  background: #efc98c;
+}
+.story-scene {
+  transform-origin: 50% 66%;
+}
+.story-door {
+  transform-box: fill-box;
+}
+.story-door-l {
+  transform-origin: left center;
+}
+.story-door-r {
+  transform-origin: right center;
+}
+.story-rangoli {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.intro-story.is-opening .story-door {
+  animation: story-door calc(var(--intro-ms) * 0.38) ease-in-out forwards;
+}
+.intro-story.is-opening .story-rangoli {
+  animation: story-spin var(--intro-ms) ease-out forwards;
+}
+.intro-story.is-opening .story-scene {
+  animation: story-zoom var(--intro-ms) ease-in forwards;
+}
+@keyframes story-door {
+  to {
+    transform: scaleX(0);
+  }
+}
+@keyframes story-spin {
+  to {
+    transform: rotate(120deg);
+  }
+}
+@keyframes story-zoom {
+  0%,
+  42% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(2.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-hint {
+    animation: none;
+  }
+}
